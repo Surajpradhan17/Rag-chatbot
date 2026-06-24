@@ -1,0 +1,22 @@
+# Secrets — never commit these
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Data / outputs
+data/
+*.pdf
+*.txt
+output_report/
+
+# IDE
+.vscode/
+.idea/
